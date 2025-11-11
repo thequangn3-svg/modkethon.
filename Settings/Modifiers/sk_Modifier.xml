@@ -1,0 +1,198 @@
+<ModifierDefs><List>
+
+	<Modifier Name="Modifier_ThanDien_1" Type="Normal">
+		<ModScale>0.3</ModScale>
+		<MaxStack>0</MaxStack>
+		<Duration>1</Duration>
+		<Display>0</Display>
+		<LuaClassName>Modifier_Lua_ThanDien_1</LuaClassName>
+	</Modifier> 
+
+	<Modifier Name="Modifier_ThanDien_2" Type="Normal">
+		<ModScale>0.3</ModScale>
+		<MaxStack>0</MaxStack>
+		<Duration>1</Duration>
+		<Display>0</Display>
+		<LuaClassName>Modifier_Lua_ThanDien_2</LuaClassName>
+	</Modifier> 
+
+</List></ModifierDefs>
+
+
+
+<!--Female-->
+<!--
+	<Modifier Name="Modifier_BichDao" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Bích Dao</DisplayName>
+		<Desc>Ảo hóa thành Bích Dao</Desc>
+		<NpcModPath>Mod/Npc/Female/BichDao/BichDao.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_DieuThuyen" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Điêu Thuyền</DisplayName>
+		<Desc>Ảo hóa thành Điêu Thuyền</Desc>
+		<NpcModPath>Mod/Npc/Female/DieuThuyen/DieuThuyen.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_LucTuyetKy" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Lục Tuyết Kỳ</DisplayName>
+		<Desc>Ảo hóa thành Lục Tuyết Kỳ</Desc>
+		<NpcModPath>Mod/Npc/Female/LucTuyetKy/LucTuyetKy.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_NguCo" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Ngu Cơ</DisplayName>
+		<Desc>Ảo hóa thành Ngu Cơ</Desc>
+		<NpcModPath>Mod/Npc/Female/NguCo/NguCo.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_TuHa" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Tử Hà</DisplayName>
+		<Desc>Ảo hóa thành Tử Hà</Desc>
+		<NpcModPath>Mod/Npc/Female/TuHa/TuHa.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_MyDoToa" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Mỹ Đỗ Toa</DisplayName>
+		<Desc>Ảo hóa thành Mỹ Đỗ Toa</Desc>
+		<NpcModPath>Mod/Npc/Female/MyDoToa/MyDoToa.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_TieuYTien" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Tử Hà</DisplayName>
+		<Desc>Ảo hóa thành Tiểu Y Tiên</Desc>
+		<NpcModPath>Mod/Npc/Female/TieuYTien/TieuYTien.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_VanVan" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Vân Vận</DisplayName>
+		<Desc>Ảo hóa thành Vân Vận</Desc>
+		<NpcModPath>Mod/Npc/Female/VanVan/VanVan.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_F1" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>F1</DisplayName>
+		<Desc>Ảo hóa thành F1</Desc>
+		<NpcModPath>Mod/Npc/Female/F1/F1.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_F2" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>F2</DisplayName>
+		<Desc>Ảo hóa thành F2</Desc>
+		<NpcModPath>Mod/Npc/Female/F2/F2.FBX</NpcModPath>
+	</Modifier> 
+-->
+
+
+
+
+
+<!--Male-->
+<!--
+	<Modifier Name="Modifier_Human" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Human</DisplayName>
+		<Desc>Ảo hóa thành Human</Desc>
+		<NpcModPath>Mod/Npc/Male/Human/Human.FBX</NpcModPath>
+	</Modifier> 
+
+	<Modifier Name="Modifier_HauNghe" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Hậu Nghệ</DisplayName>
+		<Desc>Ảo hóa thành Hậu Nghệ</Desc>
+		<NpcModPath>Mod/Npc/Male/HauNghe/HauNghe.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_LuBo" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Lữ Bố</DisplayName>
+		<Desc>Ảo hóa thành Lữ Bố</Desc>
+		<NpcModPath>Mod/Npc/Male/LuBo/LuBo.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_QuanVu" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Quan Vũ</DisplayName>
+		<Desc>Ảo hóa thành Quan Vũ</Desc>
+		<NpcModPath>Mod/Npc/Male/QuanVu/QuanVu.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_SunWuKong" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>SunWuKong</DisplayName>
+		<Desc>Ảo hóa thành SunWuKong</Desc>
+		<NpcModPath>Mod/Npc/Male/SunWuKong/SunWuKong.FBX</NpcModPath>
+	</Modifier>
+
+
+
+	<Modifier Name="Modifier_Robot" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Robot</DisplayName>
+		<Desc>Ảo hóa thành Robot</Desc>
+		<NpcModPath>Mod/Npc/Male/Robot/Robot.FBX</NpcModPath>
+	</Modifier>
+
+
+
+	<Modifier Name="Modifier_UMinh" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>U Minh</DisplayName>
+		<Desc>Ảo hóa thành U Minh Quỷ Vật</Desc>
+		<NpcModPath>Mod/Npc/Male/UMinh/UMinh.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_HuyetMa" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Huyết Ma</DisplayName>
+		<Desc>Ảo hóa thành Huyết Ma</Desc>
+		<NpcModPath>Mod/Npc/Male/HuyetMa/HuyetMa.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_MaThan" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Ma Thần</DisplayName>
+		<Desc>Ảo hóa thành Ma Thần</Desc>
+		<NpcModPath>Mod/Npc/Male/MaThan/MaThan.FBX</NpcModPath>
+	</Modifier>
+
+
+
+	<Modifier Name="Modifier_DuocLao" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Dược Lão</DisplayName>
+		<Desc>Ảo hóa thành Dược Lão</Desc>
+		<NpcModPath>Mod/Npc/Male/DuocLao/DuocLao.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_TieuViem" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>Tiêu Viêm</DisplayName>
+		<Desc>Ảo hóa thành Tiêu Viêm</Desc>
+		<NpcModPath>Mod/Npc/Male/TieuViem/TieuViem.FBX</NpcModPath>
+		<EffectBind>
+			<li Path="Effect/gsq/Prefab/long/fx_long002_shuilei_01"/>
+			<li Path="Effect/gsq/Prefab/ZaiShiXianRen_03"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="Modifier_mutant" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>mutant</DisplayName>
+		<Desc>Ảo hóa thành mutant</Desc>
+		<NpcModPath>Mod/Npc/Male/mutant/mutant.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_M1" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>M1</DisplayName>
+		<Desc>Ảo hóa thành M1</Desc>
+		<NpcModPath>Mod/Npc/Male/M1/M1.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_M2" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>M2</DisplayName>
+		<Desc>Ảo hóa thành M2</Desc>
+		<NpcModPath>Mod/Npc/Male/M2/M2.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_M3" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>M3</DisplayName>
+		<Desc>Ảo hóa thành M3</Desc>
+		<NpcModPath>Mod/Npc/Male/M3/M3.FBX</NpcModPath>
+	</Modifier>
+
+	<Modifier Name="Modifier_M4" Type="Normal" Parent="Modifier_Parent">
+		<DisplayName>M4</DisplayName>
+		<Desc>Ảo hóa thành M4</Desc>
+		<NpcModPath>Mod/Npc/Male/M4/M4.FBX</NpcModPath>
+	</Modifier>
+-->	
+

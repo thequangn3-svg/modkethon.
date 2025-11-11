@@ -1,0 +1,43 @@
+﻿<Stories><List>
+	
+	<Story Name="Story_ThanDien" Parent="BaseFillingStory">
+		<DisplayName>Nhập Thần Điện</DisplayName>
+		<Desc>Bị một nguồn lực lượng thần bí quét qua thân thể, [NAME] mơ hồ nhìn thấy hình dáng một ai đó!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Nữ Thần thân ảnh</Display>
+				<Condition><![CDATA[
+				me:GetSex() == 2
+				]]>
+				</Condition>
+				<OKResult><![CDATA[
+					me:AddModifier("Modifier_ThanDien_2", false);
+				]]>	
+				</OKResult>
+				<NOResult>me:AddMsg(XT("Không phù hợp yêu cầu giới tính,[NAME] bị Thần Điện trục xuất"));</NOResult>
+			</li>
+			<li>
+				<Display>Nam Thần thân ảnh</Display>
+				<Condition><![CDATA[
+				me:GetSex() == 1
+				]]>
+				</Condition>
+				<OKResult><![CDATA[
+					me:AddModifier("Modifier_ThanDien_1", false);
+				]]>	
+				</OKResult>
+				<NOResult>me:AddMsg(XT("Không phù hợp yêu cầu giới tính,[NAME] bị Thần Điện trục xuất"));</NOResult>
+			</li>
+			<li>
+				<Display>Rời khỏi Thần Điện</Display>
+				<OKResult>
+				<![CDATA[	
+					me:AddMsg(XT("[NAME] suy nghĩ một chút, còn là muốn rời đi tốt hơn"));
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>
